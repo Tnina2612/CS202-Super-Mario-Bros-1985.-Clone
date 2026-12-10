@@ -1,11 +1,35 @@
 # Super Mario Bros 1985. - Project CS202
 
+[![Latest release](https://img.shields.io/github/v/release/Tnina2612/CS202-Super-Mario-Bros-1985.-Clone?label=release)](https://github.com/Tnina2612/CS202-Super-Mario-Bros-1985.-Clone/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Tnina2612/CS202-Super-Mario-Bros-1985.-Clone/total)](https://github.com/Tnina2612/CS202-Super-Mario-Bros-1985.-Clone/releases)
+![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D6)
+![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus)
+![raylib 4.5](https://img.shields.io/badge/raylib-4.5-black)
+![CMake](https://img.shields.io/badge/build-CMake-064F8C?logo=cmake)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 A simple 2D Mario-style platformer game built with [Raylib](https://www.raylib.com/) and C++. It features a basic game engine structure with scenes, entities, behaviors, and levels.
 
-## How to use
-- First, open the terminal intergrated with the folder file `Mario-CS202`.
-- For the first time, run: `cmake -B build -G "MinGW Makefiles"` to download necessary.
-- For everytime later, run: `cmake --build build` to compile, `.\build\Mario.exe` to run the compiled program.
+## Download & play
+
+Get the latest version from the [Releases page](https://github.com/Tnina2612/CS202-Super-Mario-Bros-1985.-Clone/releases/latest) (Windows 10/11, x64):
+
+- **Installer (recommended):** run `Mario-CS202-Setup-<version>.exe`. It adds Start Menu and desktop shortcuts and an uninstaller. No admin rights needed.
+- **Portable:** extract `Mario-CS202-<version>-win64-portable.zip` and run `Mario.exe`. Keep `assets/`, `world-maps/` and `savedMaps/` next to the exe.
+
+The installer isn't code-signed, so Windows SmartScreen may warn about an unrecognized app. Click **More info → Run anyway**.
+
+## Build from source
+
+Requirements: a C++17 compiler (e.g. MinGW-w64 via [MSYS2](https://www.msys2.org/)) and CMake 3.10+. raylib is downloaded automatically.
+
+```sh
+cmake -B build -G "MinGW Makefiles"   # first time only: configure and fetch raylib
+cmake --build build                   # compile
+.\build\Mario.exe                     # run (from the repo root, so assets are found)
+```
+
+To build the installer, see the instructions at the top of [`installer/mario.iss`](installer/mario.iss) (requires [Inno Setup 6](https://jrsoftware.org/isinfo.php)).
 
 ## Project Structure
 
@@ -81,3 +105,9 @@ MarioRaylib/
 [1] The Spriters Resources: [Super Mario Bros](https://www.spriters-resource.com/nes/supermariobros/?fbclid=IwY2xjawKw1ABleHRuA2FlbQIxMQABHmjffl3_AHI1ruxnMnNfH3v1R_NXRe9ij0y9fkRcn45ro0t7jzzqvnV5jU0G_aem_MsrA5rZbZEvkfA96d0h-Ww)
 
 [2] Mario Mayhem: [Super Mario Bros](https://www.mariomayhem.com/downloads/sprites/super_mario_bros_sprites.php?fbclid=IwY2xjawKw2v1leHRuA2FlbQIxMQABHsk_004iqqvzIyKZMuiEVccjJ2P6MaMWv4SX6fh5ZeMsVKKxzm3rLK1nKjPo_aem_VwWVHayuh1ylnaleJHwEow)
+
+## License
+
+The source code is released under the [MIT License](LICENSE).
+
+*Super Mario Bros.* and its characters, sprites, music and sound effects are trademarks and copyrighted material of Nintendo. They are used in this non-commercial student project for educational purposes only and are **not** covered by the MIT License. This project is not affiliated with or endorsed by Nintendo.
